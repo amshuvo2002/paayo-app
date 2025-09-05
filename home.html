@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home</title>
+</head>
+<body class="bg-[#f4f5f7]">
+
+    <div class="max-w-lg mx-auto bg-white border-b-[1px] border-gray-300 p-3  min-h-[50px] flex justify-between items-center">
+        <div class="flex justify-between items-center gap-[8px]">
+           <img class="h-[50px]" src="assets/Group.png" alt="">
+           <div>
+             <h2 class="font-bold">$<span id="dollar">45000</span></h2>
+             <p class=" text-[#08080880]">Available Balance</p>
+           </div>
+        </div>
+        <div>
+            <button class="btn text-[#08080880]"><i class="fa-solid fa-arrow-right-from-bracket rotate-180 text-gray-600"></i>Log Out</button>
+        </div>
+    </div>
+
+    <div class="max-w-lg mx-auto min-h-[50px] p-[30px] bg-white">
+
+    <h1 class=" text-2xl" ><span>🔥</span><span class="font-bold">Welcome to Payooo!</span></h1>
+    <p class=" text-[#08080880]" >Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+     </di >
+
+     <div class=" grid grid-cols-3 rounded-xl gap-4 min-h-[200px] bg-white">
+
+        <div id="add-btn" class="rounded-xl mt-[30px] border-1 border-green-100 p-3 text-center hover:bg-[#f4f5f7] hover:border-[#0874f2]">
+            <img class="mx-auto" src="assets/wallet1.png" alt="">
+            <h2>Add Money</h2>
+        </div>
+        <div id="cash-out-btn" class="rounded-xl mt-[30px] border-1 border-green-100 p-3 text-center hover:bg-[#f4f5f7] hover:border-[#0874f2]">
+            <img class="mx-auto" src="assets/send1.png" alt="">
+            <h2>Cash Out</h2>
+        </div>
+        <div id="Transfer-btn" class="rounded-xl mt-[30px] border-1 border-green-100 p-3 text-center hover:bg-[#f4f5f7] hover:border-[#0874f2]">
+            <img class="mx-auto" src="assets/money1.png" alt="">
+            <h2>Transfer Money</h2>
+        </div>
+        <div id="bonus-btn" class="rounded-xl mt-[0px] border-1 border-green-100 p-3 text-center hover:bg-[#f4f5f7] hover:border-[#0874f2]">
+            <img class="mx-auto" src="assets/bonus1.png" alt="">
+            <h2>Get Bonus</h2>
+        </div>
+        <div id="paybill-btn" class="rounded-xl mt-[0px] border-1 border-green-100 p-3 text-center hover:bg-[#f4f5f7] hover:border-[#0874f2]">
+            <img class="mx-auto" src="assets/purse1.png" alt="">
+            <h2>Pay Bill</h2>
+        </div>
+        <div id="Transactions-btn" class="rounded-xl mt-[0px] border-1 border-green-100 p-3 text-center hover:bg-[#f4f5f7] hover:border-[#0874f2]">
+            <img class="mx-auto" src="assets/transaction1.png" alt="">
+            <h2>Transactions</h2>
+        </div>
+     </div>
+    </div>
+ 
+    <div class="all-form-section h-[510px] max-w-lg mx-auto">
+<!-- add money -->
+        <div class="form" id="add-money-prant">
+            <h1 class="font-semibold">Add Money</h1>
+            <form action="" class=" bg-white p-8 rounded-2xl">
+                <div>
+                    <h1>Select a Bank</h1>
+                     <select id="banks" class="select bg-[#f4f5f7] w-full mt-3 rounded-3xl">
+                     <option hidden selected>Select a Bank</option>
+                     <option>Islami Bank</option>
+                     <option>Al-Arafha</option>
+                     </select>
+                </div>
+
+                 <div class="">
+                    <label class="font-semibold" for="">Bank Account Number</label>
+                    <br>
+                    <input  id="account-number" type="text" placeholder="Enter 11 digit account number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+
+                   <div class="">
+                   <label  class="font-semibold" for="">Amount to Add</label>
+                   <br>
+                    <input id="add-Amount" type="text" placeholder="Add Amount to withdraw" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+                
+                    <div class="">
+                    <label  class="font-semibold" for="">Pin Number</label>
+                   <br>
+                   <input id="add-pin" type="text" placeholder="Enter 4 digit pin number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                   </div>
+                   
+                 <button id="add-money" class="btn justify- btn-primary mt-5 w-full rounded-3xl bg-[#0874f2]">Add money
+                 </button>
+            </form>
+        </div>
+<!-- cashout money -->
+        <div id="cashout-prant" class="form" style="display: none;">
+        <div class="all-form-section max-w-lg mx-auto">
+        <div >
+            <h1 class="font-semibold">CashOut</h1>
+            <form action="" class=" bg-white p-8 rounded-2xl">
+                 <div class="">
+                    <label class="font-semibold" for="">Agent Number</label>
+                    <br>
+                    <input  id="phone-number" type="text" placeholder="Enter 11 digit number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+
+                   <div class="">
+                   <label  class="font-semibold" for="">Amount</label>
+                   <br>
+                    <input id="withdraw-Amount" type="text" placeholder="Enter amount to withdraw" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+                
+                    <div class="">
+                    <label  class="font-semibold" for="">Pin Number</label>
+                   <br>
+                   <input id="cashout-pin" type="text" placeholder="Enter 4 digit pin number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                   </div>
+                   
+                 <button id="cashout-money" class="btn justify- btn-primary mt-5 w-full rounded-3xl bg-[#0874f2]">Withdraw Money
+                 </button>
+            </form>
+        </div>
+        </div>
+
+    </div>
+<!-- Transfer Money -->
+        <div  id="Transfer-prant" class="form" style="display: none;">
+        <div class="all-form-section max-w-lg mx-auto">
+        <div>
+            <h1 class="font-semibold">Transfer Money</h1>
+            <form action="" class=" bg-white p-8 rounded-2xl">
+                 <div class="">
+                    <label class="font-semibold" for="">User Account Number</label>
+                    <br>
+                    <input  id="tran-account-num" type="text" placeholder="Enter 11 digit number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+
+                   <div class="">
+                   <label  class="font-semibold" for="">Amount</label>
+                   <br>
+                    <input id="transfer-Amount" type="text" placeholder="Enter amount to Transfer" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+                
+                    <div class="">
+                    <label  class="font-semibold" for="">Pin Number</label>
+                   <br>
+                   <input id="transfer-pin" type="text" placeholder="Enter 4 digit pin number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                   </div>
+                   
+                 <button id="transfer-money" class="btn justify- btn-primary mt-5 w-full rounded-3xl bg-[#0874f2]">Send Now
+                 </button>
+            </form>
+        </div>
+        </div>
+
+    </div>
+<!-- Get Bonus -->
+        <div id="bonus-prant" class="form" style="display: none;">
+        <div class="all-form-section max-w-lg mx-auto">
+        <div id="cashout-prant">
+            <h1 class="font-semibold">Get $5000 Bonus</h1>
+            <form action="" class=" bg-white p-8 rounded-2xl">
+                 <div class="">
+                    <label class="font-semibold" for="">Enter Bonus Coupon</label>
+                    <br>
+                    <input  id="cupon-number" type="text" placeholder="Enter your coupon" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+                   
+                 <button id="bonus-money" class="btn justify- btn-primary mt-5 w-full rounded-3xl bg-[#0874f2]">Get Bonus
+                 </button>
+            </form>
+        </div>
+        </div>
+
+    </div>
+<!-- Pay Bill -->
+        <div id="pay-prant" class="form" style="display: none;">
+        <div class="all-form-section max-w-lg mx-auto">
+        <div id="cashout-prant">
+            <h1 class="font-semibold">Pay Bill</h1>
+
+            <form action="" class=" bg-white p-8 rounded-2xl">
+                 <div>
+                    <h1>Select To Pay</h1>
+                     <select id="banks" class="select bg-[#f4f5f7] w-full mt-3 rounded-3xl">
+                     <option hidden selected>Select To Pay</option>
+                     <option>Current Bill</option>
+                     <option>Shopping</option>
+                     <option>Water Bill</option>
+                     </select>
+                </div>
+
+
+                 <div class="">
+                    <label class="font-semibold" for="">Biller Account Number</label>
+                    <br>
+                    <input  id="pay-act-number" type="text" placeholder="Enter account number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+
+                   <div class="">
+                   <label  class="font-semibold" for="">Amount</label>
+                   <br>
+                    <input id="pay-Amount" type="text" placeholder="Amount to Pay" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                 </div>
+
+                
+                    <div class="">
+                    <label  class="font-semibold" for="">Pin Number</label>
+                   <br>
+                   <input id="pay-pin" type="text" placeholder="Enter 4 digit pin number" class=" w-full input bg-[#f4f5f7] mt-3 rounded-3xl" />
+                   </div>
+                   
+                 <button id="paybill-money" class="btn justify- btn-primary mt-5 w-full rounded-3xl bg-[#0874f2]">Pay Now
+                 </button>
+            </form>
+        </div>
+        </div>
+
+    </div>
+<!-- Transactions -->
+        <div id="Transactions-prant" class="form"  style="display: none;" >
+        <div class="all-form-section max-w-lg mx-auto">
+        <div>
+            <div class="flex justify-between items-center p-5 ">
+                <h1 class="font-semibold">Transactions History</h1>
+                <p class=" text-[#08080880]">View All</p>
+            </div>
+      <div id="Transactions-container">
+           
+         </div> 
+            
+        </div>
+        </div>
+
+    </div>
+    <script src="home.js"></script>
+</body>
+</html>
